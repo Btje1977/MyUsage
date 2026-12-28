@@ -1,6 +1,10 @@
 # MyUsage
 
-A small usage notch for the right edge of your Windows screen. It shows your Claude Code tokens, your streak, and how much of your 5-hour and weekly plan limits you have used.
+**See your Claude Code 5-hour and weekly limits on your Windows desktop.** MyUsage is a small strip on the right edge of your screen. Rest the mouse on it to see how much of your plan limits you have used, when they reset, your tokens per day, and your streak.
+
+![The three MyUsage cards: streak, last 30 days, and today with the 5-hour and weekly limits](docs/screenshot.png)
+
+<sub>Example data. The three cards are shown side by side here; in the app you open one at a time.</sub>
 
 [![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/btje1977)
 
