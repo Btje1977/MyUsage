@@ -2,7 +2,7 @@
 
 A small usage notch for the right edge of your Windows screen. It shows your Claude Code tokens, your streak, and how much of your 5-hour and weekly plan limits you have used.
 
-[![Donate](https://img.shields.io/badge/Donate-MyUsage-18bcf2)](#donate)
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/R5R51EVY9A)
 
 ## Install
 
@@ -28,8 +28,10 @@ Run `build.cmd`. It uses the C# compiler that ships with Windows. For the setup 
 
 ## Donate
 
-MyUsage is free. A way to donate is being set up; the link will appear here.
+MyUsage is free. If you like it, you can support it on Ko-fi:
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/R5R51EVY9A)
 
 ---
 
-MyUsage is an independent project, not made or endorsed by Anthropic.
+[MIT license](LICENSE). MyUsage is an independent project, not made or endorsed by Anthropic.
