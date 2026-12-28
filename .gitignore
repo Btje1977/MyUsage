@@ -1,0 +1,3 @@
+*.exe
+*.tmp
+.claude-plugin/types/
