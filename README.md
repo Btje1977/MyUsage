@@ -2,7 +2,7 @@
 
 A small usage notch for the right edge of your Windows screen. It shows your Claude Code tokens, your streak, and how much of your 5-hour and weekly plan limits you have used.
 
-[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/R5R51EVY9A)
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/btje1977)
 
 ## Install
 
@@ -30,7 +30,7 @@ Run `build.cmd`. It uses the C# compiler that ships with Windows. For the setup 
 
 MyUsage is free. If you like it, you can support it on Ko-fi:
 
-[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/R5R51EVY9A)
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on-Ko--fi-72a4f2?logo=kofi&logoColor=white)](https://ko-fi.com/btje1977)
 
 ---
 
